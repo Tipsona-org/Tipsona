@@ -105,4 +105,4 @@ It should have somewhere to go. Something to build. And a business it can become
 
 And that is where the real work begins.
 
-*Tipsona,Building the infrastructure for Africa's creator economy.*
+*Tipsona, Building the infrastructure for Africa's creator economy.*
